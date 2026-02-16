@@ -4,7 +4,7 @@ This is just the first build: pegasus-dx. The image is based on the Universal Bl
 
 
 
-There are just a few added packages for testing my understanding of Blue Build and modifying the recipe.yml file. Packages added include audex, k3b, distrobox, virt-manager, distroshelf, handbrake, makemkv, vlc, and a few others. The recipe is being modified rather frequently while I get my footing. 
+There are just a few added packages for testing my understanding of Blue Build and modifying the recipe.yml file. Packages added include audex, distrobox, virt-manager, distroshelf and a few others. I have also swapped firefox with chromium as the default browser. The recipe is being modified rather frequently while I get my footing. 
 
 My use case is primarily development and multimedia operations. I occasionally build packages from source, frequently write shell scripts, and spend a lot of time ripping/encoding various optical media that ends up on a server I host. 
 
